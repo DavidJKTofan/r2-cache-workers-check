@@ -152,6 +152,8 @@ export default {
 };
 ```
 
+> _While this setup works great for caching entire static assets like images or documents, it is not ideal for video streaming. Maybe take a look at [Cloudflare Stream](https://developers.cloudflare.com/stream/)._
+
 * * * *
 
 # Disclaimer
