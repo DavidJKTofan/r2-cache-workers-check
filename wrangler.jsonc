@@ -1,0 +1,25 @@
+/**
+ * For more details on how to configure Wrangler, refer to:
+ * https://developers.cloudflare.com/workers/wrangler/configuration/
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "r2-cache-workers-check",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-10-01",
+	"observability": {
+		"enabled": true
+	},
+	"r2_buckets": [
+		{
+			"binding": "R2_BUCKET",
+			"bucket_name": "my-r2-bucket"
+		}
+	],
+	"routes": [
+		{
+			"pattern": "r2.cf-testing.com/*",
+			"zone_id": "bef15c86c286cb58f9c8935bba13852f"
+		}
+	]
+}
